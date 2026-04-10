@@ -1,0 +1,11 @@
+﻿{
+    "Name":  "FP.Chromium.Managed",
+    "Version":  "0.1.0",
+    "ExtensionId":  "hjjgjjgbppfdbinbnnfgadlepccgagle",
+    "PackageBaseUrl":  "https://smkgithub2023.github.io/fp-public-assets/browser-extension",
+    "ZipPath":  "C:\\Users\\shkhan\\source\\repos\\FamilyPulse\\tools\\BrowserExtension\\Output\\FP.Chromium.Managed-0.1.0.zip",
+    "CrxPath":  "C:\\Users\\shkhan\\source\\repos\\FamilyPulse\\tools\\BrowserExtension\\Output\\FP.Chromium.Managed-0.1.0.crx",
+    "UpdateManifestPath":  "C:\\Users\\shkhan\\source\\repos\\FamilyPulse\\tools\\BrowserExtension\\Output\\updates.xml",
+    "SourceDir":  "C:\\Users\\shkhan\\source\\repos\\FamilyPulse\\tools\\BrowserExtension\\FamilyPulse.Chromium.Managed",
+    "GeneratedAtUtc":  "2026-04-10T00:17:49.2410957Z"
+}
